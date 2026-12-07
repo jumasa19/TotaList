@@ -1,0 +1,144 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: #18446C !important;
+}
+
+    .header{
+        position: relative;
+        top: 0;
+        z-index: 1;
+        background-color: rgb(59, 59, 59);
+        padding-bottom: 5px;
+        padding-top: 10px;
+    }
+
+        .logo img
+        {
+            transition: transform 2s;
+            width: 65%;
+        }
+
+            .logo img:hover
+            {
+            transform: scale(130%);
+            }
+
+        .menu{
+            border-bottom: gray solid 1px;  
+        }
+
+            .menu button:hover{
+                background-color: dodgerblue;
+                color: rgb(199, 147, 255);
+            }
+
+                .lista {
+                    display: none;
+                    width: 250%;
+                    padding: 20px;
+                    position: absolute;
+                    left: 50%;
+                    transform: translateX(-30%);
+                    box-shadow: 0px 10px 10px 0px rgba(0, 0, 0, 0.4);
+                    background-color: rgb(59, 59, 59) !important;
+                    border-top: 2px solid;
+                    gap: 10px;
+                    animation: mover 0.3s ease-in;
+                    list-style: none;
+                }
+
+                    .desplegable{
+                        display: grid;
+                        grid-template-columns: 1fr;
+                    }
+
+                        .desplegable a:hover{
+                            background-color: #b89a63 !important;
+                            color: #000 !important;
+                        }
+
+                        .dropdown a{
+                            color: white;
+                            font-weight:500;
+                        }
+
+                .lista2{
+                    display: none;
+                    position: absolute;
+                    left: 50%;
+                    width: 250%;
+                    padding: 15px;
+                    overflow: auto;
+                    box-shadow: 0px 10px 10px 0px rgba(0, 0, 0, 0.4);
+                    background-color: rgb(59, 59, 59) !important;
+                    border-top: 2px solid;
+                    animation: mover 0.3s ease-in;
+                    list-style: none;
+                }
+
+                    .desplegable2{
+                        display: grid;
+                        grid-template-columns: 1fr;
+                    }
+
+                        .desplegable2 a:hover{
+                            background-color: #b89a63 !important;
+                            color: #000 !important;
+                        }
+
+                        .dropdown2 a{
+                            color: white;
+                            font-weight:500;
+                        }
+
+                            .menu .btn{
+                                color: rgb(199, 147, 255);
+                            }
+
+                                .btn.active {
+                                    color: #b89a63 !important; 
+                                    font-weight: bold;
+                                }
+
+            .menu a:hover{
+                background-color: dodgerblue;
+                color: rgb(199, 147, 255);
+            }
+
+    .boton {
+        display: flex;
+        align-items: center;
+        gap: 20%;
+    }
+
+        .boton .btn{
+            color: rgb(255, 255, 255);
+            margin-left: 20px;
+        }
+
+        .avatar-nav {
+            width: 30px !important;
+            height: 30px !important;
+            border-radius: 50%;
+            object-fit: cover;  
+            border: 1px solid rgba(255, 255, 255, 0.2); 
+        }
+
+        .boton a {
+            text-decoration: none;
+            white-space: nowrap; 
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+            .boton a:hover {
+                background-color: rgba(255, 255, 255, 0.1);
+                transform: translateY(-1px);
+            }
+
+            

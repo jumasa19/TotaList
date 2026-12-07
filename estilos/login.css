@@ -1,0 +1,270 @@
+*{
+  box-sizing: border-box;
+}
+
+body{
+    background-color:#111;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    font-family:Arial, sans-serif;
+    color:white;
+}
+
+    .login{
+        width: 600px;
+        border: 2px solid black;
+        padding: 6%;
+        background-color: #1c1c1c;
+        border: none;
+        border-radius: 20px;
+        color: aliceblue;
+    }
+
+        h1{
+            text-align: center;
+            display: block;
+            width: 95%;
+            padding: 10px;
+            margin: 10px;
+            border-radius: 10px;
+        }
+
+        h2{
+            text-align:center;
+            margin-bottom:20px;
+        }
+
+        .google{
+            width: 100%;
+        }
+
+        .google button{
+            width: 50%;
+            padding:10px;
+            border-radius:5px;
+            border:none;
+            cursor:pointer;
+            font-weight:bold;
+        }
+
+            .google-btn{
+                background-color: white;
+                border:1px solid #555;
+            }
+
+                .google-btn a{
+                    text-decoration: none;
+                    color: black;
+                }
+
+        .separador{
+            display:flex;
+            align-items:center;
+            gap:10px;
+            margin:20px 0;
+        }
+
+        .error{
+            background-color: rgb(175, 74, 74);
+            color: black;
+            padding: 10px;
+            width: 95%;
+            border-radius: 5px;
+            margin: 20px auto;
+        }
+
+            .separador span{
+                flex:1;
+                height:1px;
+                background:#444;
+            }
+        
+        label{
+            color: aliceblue;
+            font-size: 18px;
+            padding: 10px;
+            font-weight: 300;
+        }
+
+        input{
+            width: 100%;
+            padding:10px;
+            margin-top:5px;
+            background:#333;
+            border:none;
+            border-radius:5px;
+            color:white;
+        }
+
+        .password{
+            display:flex;
+            align-items:center;
+            justify-content: flex-start;
+        }
+
+        .input-password {
+            position: relative;
+        }
+
+            .input-password input {
+                width: 100%;
+                padding-right: 40px;
+            }
+
+            .mostrar {
+                position: absolute;
+                right: 12px;
+                top: 50%;
+                transform: translateY(-50%);
+                cursor: pointer;
+                color: #555;
+            }
+
+                .mostrar:hover {
+                    color: white;
+                }
+
+        .mantener{
+            margin:15px 0;
+            display: flex;
+            align-items:center;
+        }
+
+            .mantener label{
+                font-size: 14px;
+                display: flex;
+                align-items:center;
+                margin-left: -10px;
+                white-space: nowrap;
+                gap: 5px;
+            }
+
+        .boton-login{
+            width:100%;
+            display: flex;
+            justify-content: center;
+        }
+
+            .boton-login button{
+                width:35%;
+                padding:12px;
+                background-color:#4a6cc3;
+                border:none;
+                color:white;
+                font-size:16px;
+                border-radius:5px;
+                cursor:pointer;
+            }
+
+        .olvidar{
+            text-align:center;
+            margin:15px 0;
+            font-size:13px;
+        }
+
+            .olvidar a{
+                color:#9bbcff;
+                text-decoration:none;
+            } 
+
+        .boton-registro{
+            display: flex;
+            width: 100%;
+            justify-content: center;
+        }
+
+            .boton-registro a{
+                width:35%;
+                padding:12px;
+                text-align: center;
+                background-color:#444;
+                border:none;
+                color:white;
+                font-size:16px;
+                border-radius:5px;
+                cursor:pointer;
+                text-decoration:none;
+            }
+
+        .boton-crear-cuenta{
+            width:100%;
+            display: flex;
+            justify-content: center;
+        }
+
+            .boton-crear-cuenta button{
+                margin-top: 50px;
+                width:45%;
+                padding:12px;
+                background-color:#4a6cc3;
+                border:none;
+                color:white;
+                font-size:16px;
+                border-radius:5px;
+                cursor:pointer;
+            }
+
+        .cuenta{
+            margin-top: 30px;
+            text-align: center;
+            margin-bottom: -2px;
+            font-size: 12px;
+        }
+        
+        .boton-iniciar-sesion{
+            display: flex;
+            width: 100%;
+            justify-content: center;
+        }
+
+            .boton-iniciar-sesion a{
+                display: block;
+                width:45%;
+                padding:12px;
+                text-align: center;
+                background-color:#1c1c1c;
+                border:#9bbcff solid 2px;
+                color:#9bbcff;
+                font-size:16px;
+                border-radius:5px;
+                cursor:pointer;
+                text-decoration:none;
+            }
+        
+        .boton-usuario{
+            width:100%;
+            display: flex;
+            justify-content: center;
+        }
+
+            .boton-usuario button{
+                width:45%;
+                padding:12px;
+                background-color:#4a6cc3;
+                border:none;
+                color:white;
+                font-size:16px;
+                border-radius:5px;
+                cursor:pointer;
+                margin-top: 20px;
+            }
+
+        .texto-usuario{
+            margin-bottom: 20px;
+            text-align: start;
+            font-size: 14px;
+        }
+        
+
+        .nav-item form input {
+              width: 0;
+              padding: 0;
+              border: none;
+              transition: width 0.4s ease, padding 0.4s ease;
+              background: transparent;
+              color: white;
+              border-bottom: 1px solid white;
+              border-radius: 0;
+            }

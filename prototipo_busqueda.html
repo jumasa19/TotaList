@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Play:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilos/prototipo.css">
+    <title>Busqueda</title>
+</head>
+<body>
+    <div class="search-container">
+        <div class="search-navigation d-flex flex-wrap justify-content-center mb-3">
+            <span class="nav-separator">#</span>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">A</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">B</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">C</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">D</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">E</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">F</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">G</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">H</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">I</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">J</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">K</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">L</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">M</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">N</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">Ñ</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">O</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">P</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">Q</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">R</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">S</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">T</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">U</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">V</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">W</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">X</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">Y</a>
+            <a href="busqueda.php?query='.$letra.'" class="nav-letter">Z</a>
+        </div>
+        <form action="busqueda.php" method="GET" class="main-search-form pb-4">
+            <div class="input-group">
+                <input type="text" name="query" class="form-control" placeholder="Busqueda..." autocomplete="off">
+                <button type="submit" class="btn-search">
+                    <i class="fas fa-search"></i> 
+                </button>
+            </div>
+        </form>
+        
+    </div>
+    <div class="col-12 mt-5 busqueda-filtrada">
+        <div class="d-flex justify-content-between align-items-center mb-4 border-bottom border-secondary pb-2">
+            <h3 class="text-dark m-0">Temporadas</h3>
+            <button id="verMasTemporadas" class="btn-view-more">Ver más</button>
+        </div>
+        <div class="season-container">
+            <div class="season-grid">
+                <a href="busqueda.php?temporada=temporada" class="season-link">
+                    estacion-año-1
+                </a>
+                <a href="busqueda.php?temporada=temporada" class="season-link">
+                    estacion-año-2
+                </a>
+                <a href="busqueda.php?temporada=temporada" class="season-link">
+                    estacion-año-3
+                </a>
+                <a href="busqueda.php?temporada=temporada" class="season-link">
+                    estacion-año-4
+                </a>
+                <a href="busqueda.php?temporada=temporada" class="season-link">
+                    estacion-año-5
+                </a>
+                <a href="busqueda.php?temporada=temporada" class="season-link">
+                    estacion-año-6
+                </a>
+                <a href="busqueda.php?temporada=temporada" class="season-link">
+                    estacion-año-7
+                </a>
+                <a href="busqueda.php?temporada=temporada" class="season-link">
+                    estacion-año-8
+                </a>
+                <a href="busqueda.php?temporada=temporada" class="season-link">
+                    estacion-año-9
+                </a>
+                <a href="busqueda.php?temporada=temporada" class="season-link">
+                    estacion-año-10
+                </a>
+                <a href="busqueda.php?temporada=temporada" class="season-link">
+                    estacion-año-11 
+                </a>
+                <a href="busqueda.php?temporada=temporada" class="season-link">
+                    estacion-año-12  
+                </a>
+                <a href="busqueda.php?temporada=temporada" class="season-link">
+                    estacion-año-13
+                </a>
+                <a href="busqueda.php?temporada=temporada" class="season-link">
+                    estacion-año-14
+                </a>
+                <a href="busqueda.php?temporada=temporada" class="season-link">
+                    estacion-año-15
+                </a>
+                <a href="busqueda.php?temporada=temporada" class="season-link">
+                    estacion-año-16
+                </a>
+            </div>
+        </div>
+        <div class="d-flex justify-content-between align-items-center mb-4 border-bottom border-secondary pb-2 mt-5">
+            <h3 class="text-dark m-0">Generos</h3>
+        </div>
+        <div class="season-container">
+            <div class="season-grid">
+               <a href="busqueda.php?genero=genero" class="season-link">
+                    genero 1
+                </a>
+                <a href="busqueda.php?genero=genero" class="season-link">
+                    genero 2
+                </a>
+                <a href="busqueda.php?genero=genero" class="season-link">
+                    genero 3
+                </a>
+                <a href="busqueda.php?genero=genero" class="season-link">
+                    genero 4
+                </a>
+                <a href="busqueda.php?genero=genero" class="season-link">
+                    genero 5
+                </a>
+                <a href="busqueda.php?genero=genero" class="season-link">
+                    genero 6
+                </a>
+                <a href="busqueda.php?genero=genero" class="season-link">
+                    genero 7
+                </a>
+                <a href="busqueda.php?genero=genero" class="season-link">
+                    genero 8 
+                </a>
+                <a href="busqueda.php?genero=genero" class="season-link">
+                    genero 9
+                </a>
+                <a href="busqueda.php?genero=genero" class="season-link">
+                    genero 10
+                </a>
+                <a href="busqueda.php?genero=genero" class="season-link">
+                    genero 11
+                </a>
+                <a href="busqueda.php?genero=genero" class="season-link">
+                    genero 12
+                </a>
+                 <a href="busqueda.php?genero=genero" class="season-link">
+                    genero 13
+                </a>
+                 <a href="busqueda.php?genero=genero" class="season-link">
+                    genero 14
+                </a>
+                <a href="busqueda.php?genero=genero" class="season-link">
+                    genero 15
+                </a>
+                 <a href="busqueda.php?genero=genero" class="season-link">
+                    genero 16
+                </a>
+            </div>
+        </div>
+        <div class="d-flex justify-content-between align-items-center mb-4 border-bottom border-secondary pb-2 mt-5">
+            <h3 class="text-dark m-0">Generos explicitos</h3>
+        </div>
+        <div class="season-container">
+            <div class="season-grid">
+               <a href="busqueda.php?genero=genero-explicito" class="season-link">
+                    genero-explicito-1
+                </a>
+                <a href="busqueda.php?genero=genero-explicito" class="season-link">
+                    genero-explicito-2
+                </a>
+                <a href="busqueda.php?genero=genero-explicito" class="season-link">
+                    genero-explicito-3
+                </a>
+            </div>
+        </div>
+        <div class="d-flex justify-content-between align-items-center mb-4 border-bottom border-secondary pb-2 mt-5">
+            <h3 class="text-dark m-0">Temas</h3>
+        </div>
+        <div class="season-container">
+            <div class="season-grid">
+               <a href="busqueda.php?tema=tema" class="season-link">
+                    tema 1
+                </a>
+                <a href="busqueda.php?tema=tema" class="season-link">
+                    tema 2
+                </a>
+                <a href="busqueda.php?tema=tema" class="season-link">
+                    tema 3
+                </a>
+                <a href="busqueda.php?tema=tema" class="season-link">
+                    tema 4
+                </a>
+                <a href="busqueda.php?tema=tema" class="season-link">
+                    tema 5
+                </a>
+                <a href="busqueda.php?tema=tema" class="season-link">
+                    tema 6
+                </a>
+                <a href="busqueda.php?tema=tema" class="season-link">
+                    tema 7
+                </a>
+                <a href="busqueda.php?tema=tema" class="season-link">
+                    tema 8
+                </a>
+                <a href="busqueda.php?tema=tema" class="season-link">
+                    tema 9
+                </a>
+                <a href="busqueda.php?tema=tema" class="season-link">
+                    tema 10
+                </a>
+                <a href="busqueda.php?tema=tema" class="season-link">
+                    tema 11
+                </a>
+                <a href="busqueda.php?tema=tema" class="season-link">
+                    tema 12
+                </a>
+                <a href="busqueda.php?tema=tema" class="season-link">
+                    tema 13
+                </a>
+                <a href="busqueda.php?tema=tema" class="season-link">
+                    tema 14
+                </a>
+                <a href="busqueda.php?tema=tema" class="season-link">
+                    tema 15
+                </a>
+                <a href="busqueda.php?tema=tema" class="season-link">
+                    tema 16
+                </a>
+            </div>
+        </div>
+        <div class="d-flex justify-content-between align-items-center mb-4 border-bottom border-secondary pb-2 mt-5">
+            <h3 class="text-dark m-0">Demografias</h3>
+        </div>
+        <div class="season-container">
+            <div class="season-grid">
+               <a href="busqueda.php?demografia=demografia" class="season-link">
+                    demografia 1
+                </a>
+                <a href="busqueda.php?demografia=demografia" class="season-link">
+                    demografia 2
+                </a>
+                <a href="busqueda.php?demografia=demografia" class="season-link">
+                    demografia 3
+                </a>
+                <a href="busqueda.php?demografia=demografia" class="season-link">
+                    demografia 4
+                </a>
+                <a href="busqueda.php?demografia=demografia" class="season-link">
+                    demografia 5
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

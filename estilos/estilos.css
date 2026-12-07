@@ -1,0 +1,566 @@
+/* inicio.php */
+.container{
+    justify-content: center;
+    justify-items: center;
+    background-color: #121212; 
+}
+
+  .titulo h3{
+        text-align: center;
+        width: 100%;
+        font-size: 25px;
+        margin-top: 7%;
+        color: white;
+        font-weight:700;
+    }
+
+        .tarjeta {
+            flex: 1 1 250px;
+            max-width: 300px;
+            min-width: 0;
+            border: none;
+            background-color: transparent;
+        }
+
+            .tarjeta .card-link {
+                display: block;
+            }
+
+            .tarjeta .card-link.sin-imagen::before {
+                content: "Imagen no disponible";
+                display: flex;
+                height: 500px;
+                align-items: center;
+                justify-content: center;
+                color: #bbb;
+                background-color: #252525;
+                border-radius: 10px;
+            }
+
+            .tarjeta p{
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                margin: 0;
+                padding: 10px;
+                font-size: 14px;
+                color: white;
+                background-color: rgba(0, 0, 0, 0.6); 
+            }
+
+            .tarjeta img {
+                width: 100%;
+                height: 500px;
+                border-radius: 10px;
+                transition: transform 0.3s ease, filter 0.3s ease;
+                object-fit: cover;
+                object-position: center;
+            }
+
+                .tarjeta img:hover{
+                    filter: brightness(50%);
+                    }
+
+        .prev {
+            left: -12%; 
+            width: 10%;
+        }
+
+        .next {
+            right: -12%; 
+            width: 10%;
+        }
+
+            .prev-icon,
+            .next-icon {
+                width: 3rem;
+                height: 3rem;
+            }
+
+        .tarjeta2 {
+            flex: 0 0 calc(33.33% - 20px); 
+            max-width: calc(33.33% - 20px);
+            border: none;
+            background-color: transparent;
+        }
+
+            .tarjeta2 a{
+                text-decoration: none;
+                color: white;
+            }
+
+            .tarjeta2 img {
+                border-radius: 10px;
+                transition: transform 0.3s ease, filter 0.3s ease;
+            }
+
+                .tarjeta2:hover img {
+                    filter: brightness(50%);
+                }
+
+        .prev2 {
+            left: -12%; 
+            width: 10%;
+        }
+
+        .next2 {
+            right: -12%; 
+            width: 10%;
+        }
+
+.modal {
+    background-color: rgba(0, 0, 0, 0.8); 
+    z-index: 2000; 
+}
+
+    .modal-dialog {
+        max-width: 900px;
+    }
+
+        .modal-content {
+            filter: none;
+            background-color: transparent;
+            border: none;
+        }
+
+            .btn-cerrar-custom {
+                position: absolute;
+                top: -10px;    
+                right: -10px;  
+                background: none;
+                border: none;
+                color: white;  
+                font-size: 35px; 
+                z-index: 2100;  
+                cursor: pointer;
+                padding: 0;
+                line-height: 1;
+                transition: transform 0.2s ease;
+            }
+
+                .btn-cerrar-custom:hover {
+                    transform: scale(1.1); 
+                    color: #ddd;
+                }
+
+            .modal-body {
+                padding: 0; 
+            }
+
+                iframe {
+                    width: 100%; 
+                    border-radius: 10px; 
+                    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.5); 
+                }
+
+                #videoIframe {
+                    z-index: 1900;
+                    background-color: black; 
+                }
+
+.cookie-banner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(15, 15, 15, 0.98); 
+    border-top: 1px solid #333;
+    z-index: 9999;
+    box-shadow: 0 -10px 30px rgba(0,0,0,0.5);
+}
+
+    .cookie-text {
+        color: #bbb;
+        font-size: 0.95rem;
+    }
+
+.footer-anime {
+    background-color: #0d0d0d; 
+    color: #ffffff;
+    border-top: 3px solid #343a40;
+}
+
+    .footer-anime h5 {
+        font-size: 1.1rem;
+        font-weight: 600;
+        margin-bottom: 20px;
+        color: #eee;
+    }
+
+    .footer-anime ul li {
+        margin-bottom: 10px;
+    }
+
+        .footer-anime ul li a {
+            color: #b0b0b0;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+            .footer-anime ul li a:hover {
+                color: #fff;
+                padding-left: 5px;
+            }
+
+    .footer-anime .form-control {
+        background-color: rgba(255, 255, 255, 0.1) !important;
+        border: 1px solid #333;
+        color: #fff;
+    }
+
+        .footer-anime .form-control:focus {
+            background-color: #222;
+            border-color: #007bff;
+            box-shadow: none;
+            color: #fff;
+        }
+
+        .footer-anime .form-control::placeholder {
+            color: #bbb !important; 
+            opacity: 1; 
+        }
+
+    .footer-logo {
+        width: 30%;
+    }
+
+        .redes-sociales a {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background: #1a1a1a;
+            color: #fff;
+            text-align: center;
+            line-height: 40px;
+            border-radius: 50%;
+            margin-right: 10px;
+            transition: 0.3s;
+        }
+
+            .redes-sociales a:hover {
+                background: #007bff;
+                transform: translateY(-3px);
+            }
+
+/* detalles.php */
+.detalles{
+    background-color: #121212 !important;
+    color: white;
+}
+
+    .badge-score {
+        background-color: #ffdd57; 
+        color: black;
+        font-size: 1.2rem;
+        font-weight: bold; 
+        padding: 5px 10px; 
+        border-radius: 8px; 
+    }
+
+        .btn-fav {
+            border: 2px solid rgb(255, 255, 255); 
+            background: transparent;
+            transition: all 0.3s ease;
+            border-radius: 8px;
+            padding: 10px;
+            font-weight: 500;
+        }
+
+            .btn-fav:hover {
+                border-color: rgba(255, 255, 255, 0.4);
+                background-color: rgba(255, 255, 255, 0.1);
+                transform: translateY(-2px);
+            }
+
+            .btn-fav.active {
+                background-color: #ff4757 !important;
+                border-color: #ff4757 !important;
+                color: white !important;
+                box-shadow: 0 4px 15px rgba(255, 71, 87, 0.3);
+            }
+
+                .btn-fav.active i {
+                    color: white !important;
+                }
+
+    .sinopsis {
+        line-height: 1.6;
+        color: #ccc;
+    }
+
+    .botones_detalles{
+        width: 100%;
+        gap: 20px;
+    }
+
+        .botones_detalles a{
+            width: 20%;
+        }
+
+/* busqueda.php */
+.search-container {
+    background-color: #121212; 
+    padding: 30px 10%;
+    color: #aaa;
+}
+
+    .search-navigation {
+        font-size: 14px;
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+
+        .nav-letter {
+            color: #999;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+            .nav-letter:hover {
+                color: #fff;
+            }
+
+    .main-search-form .input-group {
+        background: #2a2a2a;
+        border-radius: 10px;
+        overflow: hidden;
+        border: 2px solid transparent;
+        transition: 0.3s;
+    }
+
+        .main-search-form .input-group:focus-within {
+            border-color: #555;
+        }
+
+    .main-search-form .form-control {
+        background: transparent;
+        border: none;
+        color: #fff;
+        padding: 15px 25px;
+        font-size: 18px;
+        box-shadow: none;
+    }
+
+        .form-control::placeholder {
+            color: #bbb !important; 
+            opacity: 1;
+        }
+
+        .btn-search {
+            background: transparent;
+            border: none;
+            color: #555;
+            padding: 0 25px;
+            font-size: 20px;
+        }
+
+            .btn-search:hover {
+                color: #fff;
+            }
+
+                .favorito-btn {
+                    position: absolute;
+                    top: 10px;
+                    right: 10px;
+                    z-index: 10;
+                    background: rgba(0, 0, 0, 0.6);
+                    color: white;
+                    width: 35px;
+                    height: 35px;
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    cursor: pointer;
+                    transition: 0.3s;
+                }
+
+                    .favorito-btn:hover {
+                        background: #ff4757;
+                        transform: scale(1.2);
+                    }
+
+                    .favorito-btn.active i {
+                        color: #ff4757;
+                        font-weight: 900; 
+                    }
+
+                    .favorito-btn i {
+                        transition: all 0.3s ease;
+                    }
+
+                        .favorito-btn.active i {
+                            color: #ff4757; 
+                            font-weight: 900; 
+                        }
+
+            .season-container {
+                max-width: 100%;
+                margin: auto;
+            }
+
+                .season-grid {
+                    display: grid;
+                    grid-template-columns: repeat(4, 1fr); 
+                    gap: 15px 30px; 
+                }
+
+                    .season-link {
+                        color: #b0b0b0; 
+                        text-decoration: none;
+                        font-size: 15px;
+                        display: flex;
+                        align-items: center;
+                        transition: 0.2s;
+                    }
+
+                        .season-link:hover {
+                            color: #7fb5ff;
+                        }
+
+                        .season-link i {
+                            font-size: 10px;
+                            margin-right: 10px;
+                            color: #555; 
+                        }
+
+        .btn-view-more {
+            background: none;
+            border: none;
+            color: #7fb5ff;
+            font-size: 14px;
+            font-weight: bold;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+            .btn-view-more:hover {
+                color: white;
+                text-decoration: underline;
+            }
+
+/* top.php  */
+.ranking-number {
+    position: absolute;
+    left: 10px;
+    font-size: 4rem;  
+    color: rgb(255, 255, 255);
+    font-family: 'Play', sans-serif;
+    z-index: 1;
+    pointer-events: none; 
+}
+
+    .card-anime:hover .ranking-number {
+        color: rgb(145, 255, 0); 
+        transition: 0.3s;
+    }
+
+.btn-pagination {
+    display: inline-flex;
+    align-items: center;
+    background-color: #3165b4; 
+    color: white !important;
+    text-decoration: none !important;
+    padding: 6px 15px;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+    .btn-pagination:hover {
+        background-color: #265191; 
+    }
+
+    .btn-pagination i {
+        font-size: 11px;
+    }
+
+    .btn-pagination .fa-chevron-left { margin-right: 8px; }
+    .btn-pagination .fa-chevron-right { margin-left: 8px; }
+
+    .btn-pagination.disabled {
+        background-color: #3a3a3a; 
+        color: #888 !important;
+        cursor: default;
+        opacity: 0.7;
+    }
+/* favoritos.php */
+.fila {
+    justify-content: start;
+}
+
+    .columna {
+        min-width: 310px;
+        max-width: 320px;
+    }
+
+        .anime-fav-container {
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            aspect-ratio: 2 / 3; 
+        }
+
+            .anime-fav-container img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                transition: transform 0.3s ease;
+            }
+
+                .anime-fav-container img:hover {
+                    transform: scale(1.1); 
+                }
+
+            .anime-fav-link {
+                text-decoration: none !important;
+            }
+
+                .anime-fav-overlay {
+                    position: absolute;
+                    bottom: 0;
+                    left: 0;
+                    right: 0;
+                    background: rgba(0, 0, 0, 0.8); 
+                    color: white;
+                    padding: 10px;
+                    opacity: 0; 
+                    transition: opacity 0.3s ease;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    text-align: center;
+                    height: 100%; 
+                }
+
+                    .anime-fav-overlay:hover {
+                        opacity: 1; 
+                    }
+
+                    .anime-fav-title {
+                        font-size: 0.9rem;
+                        font-weight: bold;
+                        padding: 5px;
+                    }
+
+        .empty-fav-container {
+            min-height: 40vh; 
+            width: 100%; 
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        .empty-fav-content i {
+            opacity: 0.3;    
+            display: block;
+            margin-bottom: 30px;
+        }

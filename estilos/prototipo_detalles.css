@@ -1,0 +1,224 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    background-color: lightblue;
+    font-family: "Play", sans-serif;
+    color: #111;
+}
+
+.header {
+    position: relative;
+    z-index: 10;
+    background-color: lightcyan;
+    padding: 10px 0 5px;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.35);
+}
+
+.contenedor-principal {
+    width: min(100%, 1320px);
+    margin: 0 auto;
+}
+
+.logo {
+    margin: 0;
+}
+
+.logo a {
+    display: inline-block;
+    text-decoration: none;
+    color: black;
+    transition: transform 0.3s ease;
+}
+
+.logo a:hover {
+    transform: scale(1.05);
+}
+
+.menu {
+    width: 100%;
+    border-bottom: 1px solid gray;
+}
+
+.menu .navbar-nav {
+    gap: 0.5rem;
+}
+
+.menu .btn,
+.menu .nav-link {
+    color: black;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.menu button:hover,
+.menu a:hover {
+    background-color: dodgerblue;
+    color: rgb(199, 147, 255);
+}
+
+.lista,
+.lista2 {
+    min-width: 220px;
+    max-width: min(90vw, 320px);
+    padding: 12px;
+    position: absolute;
+    left: 0;
+    transform: none;
+    box-shadow: 0 10px 10px 0 rgba(0, 0, 0, 0.4);
+    background-color: rgb(59, 59, 59) !important;
+    border-top: 2px solid #b89a63;
+    animation: mover 0.3s ease-in;
+    list-style: none;
+}
+
+.desplegable,
+.desplegable2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+}
+
+.desplegable a:hover,
+.desplegable2 a:hover {
+    background-color: #b89a63 !important;
+    color: #000 !important;
+}
+
+.dropdown a,
+.dropdown2 a {
+    color: white;
+    font-weight: 500;
+}
+
+.boton {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.75rem;
+}
+
+.boton .btn {
+    color: black;
+    margin-left: 0;
+    background: transparent;
+    border: none;
+}
+
+.avatar-nav {
+    width: 30px !important;
+    height: 30px !important;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.boton a {
+    text-decoration: none;
+    white-space: nowrap;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.boton a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: translateY(-1px);
+}
+
+.poster{
+    width: 100%;
+    max-width: 600px;
+    height: 500px;
+    border: solid 2px black;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.botones_detalles{
+        width: 100%;
+        gap: 20px;
+    }
+
+        .botones_detalles a{
+            width: 20%;
+        }
+
+        .score{
+            border: solid 2px black;
+            padding: 1px;
+            width: 30%;
+            background-color: goldenrod;
+        }
+
+        .botones_agregar{
+            width: 100%;
+        }
+
+            .botones_agregar button{
+                width: 100%;
+            }
+
+            .footer-anime {
+    background-color: lightseagreen;
+    color: #ffffff;
+}
+
+.footer-container {
+    width: min(100%, 1320px);
+    margin: 0 auto;
+    padding-inline: 1rem;
+}
+
+.footer-anime h5 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #eee;
+}
+
+.footer-anime ul li {
+    margin-bottom: 10px;
+}
+
+.footer-anime ul li a {
+    color: #fff ;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-anime ul li a:hover {
+    color: #fff;
+    padding-left: 5px;
+}
+
+.footer-logo {
+    width: min(180px, 100%);
+}
+
+.redes-sociales a {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background: #1a1a1a;
+    color: #fff;
+    text-align: center;
+    line-height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.redes-sociales a:hover {
+    background: #007bff;
+    transform: translateY(-3px);
+}

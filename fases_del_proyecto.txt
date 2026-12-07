@@ -1,0 +1,126 @@
+FASES DEL PROYECTO
+
+1.- Ámbito de proyecto (Jueves 11 de Marzo)
+En esta primera fase indicamos en qué consistirá nuestro proyecto, delimitamos qué pretendemos conseguir
+siendo lo más específicos posible. Qué se conseguirá y qué NO hará nuestro proyecto es importante para saber
+dónde concentrar nuestra atención y esfuerzos. Debemos intentar que esta fase sea lo más minuciosa posible ya
+que esto nos ahorrará tiempo y costes futuros. Conviene detallar estos dos puntos:
+Enunciado del problema.
+Idea de solución.
+2.- Estudio de Viabilidad y Planificación (Viernes 12 de Marzo)
+Es la etapa inicial donde se definen los objetivos, alcance y recursos necesarios para el proyecto. En esta fase, se
+identifican los requerimientos del cliente, se priorizan necesidades y se establecen los plazos, presupuestos y
+equipos involucrados. Su propósito es crear una hoja de ruta clara que minimice riesgos y asegure que el software
+cumpla con las expectativas.
+Dicha fase también engloba la evaluación de la viabilidad del proyecto, identificando posibles limitaciones técnicas
+o financieras. Al final de la planificación, se cuenta con un plan detallado que guía las siguientes etapas del
+desarrollo, asegurando que el trabajo se realice de manera eficiente, dentro de los parámetros establecidos y
+teniendo en cuenta los recursos humanos disponibles.
+Viabilidad Técnica (hardware y software): necesidades en ambos sentidos (tanto hw como sw) para dar
+solución al problema, existencia, disponibilidad, etc.
+Viabilidad Económica. (Varios presupuestos, darle precio al hardware y software necesario y especificado en
+el estudio de viabilidad técnico). Al final de entre todas las propuestas se elegirá una.
+Viabilidad Temporal o Planificación. (Diagrama de GANTT). Identificar bien todas las tareas a desarrollar en el
+proyecto desde el principio hasta el final. Asignarles el tiempo que se va a tardar en desarrollar cada una de
+ellas. Algunas actividades irán solapadas.
+
+3.- Análisis (Lunes 15 de Marzo)
+Es la fase del desarrollo de software donde se estudian en detalle los requisitos recopilados durante la planificación
+para transformarlos en especificaciones funcionales claras. Se busca comprender qué necesita el usuario,
+definiendo cómo debe funcionar el software y qué problemas debe resolver. En esta etapa, se elaboran modelos,
+diagramas y documentación técnica que describen el comportamiento esperado del sistema.
+
+La fase de análisis es crucial para identificar posibles desafíos y garantizar que los requisitos sean completos,
+consistentes y viables. Asimismo, sirve como base para el diseño y desarrollo del software, asegurando que las
+soluciones propuestas sean precisas y alineadas con las expectativas del cliente y las capacidades del equipo
+técnico.
+
+3.1 Recogida de información al cliente (entrevistas).
+Se realizarán varias entrevistas (especificando en cada una de ellas número de entrevista, fecha y hora, preguntas
+y respuestas) para recoger toda la información necesaria.
+A quién se le realizarán las entrevistas: dueño empresa, trabajadores que van a usar el sw, etc.
+
+3.2 Prototipos de software :
+Este diseño conduce a la construcción de un prototipo, el cual es evaluado por el cliente para una
+retroalimentación; gracias a esta se refinan los requisitos del software que se desarrollará. La interacción ocurre
+cuando el prototipo se ajusta para satisfacer las necesidades del cliente. Esto permite que al mismo tiempo el
+desarrollador entienda mejor lo que se debe hacer y el cliente vea resultados a corto plazo.
+
+3.3 Análisis de requisitos DIAGRAMA DE FLUJO DE DATOS
+
+- Requerimiento de Datos → Información/Datos necesarios para el sistema.
+- Para cada Proceso identificado en la recogida de información se pretende obtener una pequeña jerarquía de
+funciones y un flujo de “mini procesos” de que constará.
+- Especificación de flujo entre los distintos procesos del sistema.
+
+4.- Diseño (Martes 16 de Marzo)
+Aquí se define cómo se implementará el sistema para cumplir con los requisitos establecidos en el análisis. En esta
+fase, se crea una arquitectura que organiza los componentes del software, incluyendo su estructura, interfaces, y
+flujo de datos. También se especifican tecnologías, herramientas y patrones a utilizar para garantizar una solución
+escalable.
+Dicha etapa contempla tanto el diseño a alto nivel (arquitectura del sistema) como el diseño detallado
+(estructuras de datos, algoritmos y diagramas técnicos). El diseño actúa como un plano que guía a los
+desarrolladores durante la construcción del software, asegurando que cada parte del sistema sea funcional,
+coherente y alineada con los objetivos del proyecto.
+Con respecto a los DATOS
+Diseño Conceptual
+Diseño Lógico
+Normalización
+
+Con respecto a los Procesos: para cada proceso, determinar:
+
+Entrada y Salida
+Procesamiento que realiza (pseudocódigo)
+
+5.- Programación o Codificación (Miércoles 17 de Marzo)
+La codificación se trata de la etapa donde se convierte el diseño en código funcional. En ella, los desarrolladores
+escriben, prueban y depuran el software utilizando lenguajes de programación y herramientas previamente
+seleccionadas. El objetivo es construir cada componente del sistema según las especificaciones del diseño,
+asegurando que funcione de manera correcta e integrada.
+Tal etapa requiere atención al detalle y colaboración constante para garantizar que el código sea eficiente, legible
+y escalable. La programación culmina con la creación de un software ejecutable que puede ser sometido a
+pruebas para verificar su correcto funcionamiento y cumplimiento de los requisitos establecidos.
+Instalación Sistema operativo.
+Instalación Software.
+Programación aplicación.
+Con respecto a los Datos:
+Recopilación y “ejecución” de sentencias DDL necesarias para crear los esquemas de la Base de Datos.
+Carga y conversión de los datos.
+Codificación e integración de procesos.
+6.- Pruebas del sistema
+Durante esta etapa se verifica y válida que el sistema funcione correctamente y cumpla con los requisitos
+establecidos. Por ello, se realizan diferentes tipos de pruebas, como pruebas unitarias, de integración, de sistema y
+de aceptación, para identificar y corregir errores en el código, asegurando la calidad del software.
+El objetivo principal de las pruebas es garantizar que el software sea confiable, eficiente y que ofrezca una
+experiencia de usuario satisfactoria. Consiste en una fase decisiva para minimizar riesgos antes del lanzamiento,
+asegurando que el producto final sea estable y cumpla con las expectativas del cliente. Las pruebas se pueden ir
+realizando desde el proceso de codificación hasta el final de la vida del software (cuando deja de utilizarse)
+7.- Implementación o despliegue
+Es a lo largo de esta etapa donde el sistema desarrollado se pone en funcionamiento en el entorno real. Asimismo,
+se despliega el software en los servidores, dispositivos o infraestructura correspondiente y se configura para que los
+usuarios puedan interactuar con él. El proceso engloba la instalación, migración de datos y ajustes necesarios para
+que el sistema opere correctamente.
+Además, la implementación puede realizarse de manera gradual, por fases o en un único despliegue completo,
+dependiendo de la estrategia elegida. Durante esta etapa, se supervisa el rendimiento del software y se solucionan
+problemas iniciales para garantizar su estabilidad y funcionalidad en el entorno de producción.
+8.- Mantenimiento
+Es la fase en la que se realizan mejoras, actualizaciones y correcciones después de que el sistema ha sido
+implementado y está en uso. Su objetivo es asegurar que el software siga funcionando correctamente, adaptarse a
+nuevos requerimientos o cambios en el entorno, y solucionar errores que puedan surgir con el tiempo.
+
+Su fin principal es prolongar la vida útil del software y mantener su relevancia. Contempla actividades como la
+optimización del rendimiento, implementación de nuevas funciones y la garantía de seguridad frente a posibles
+vulnerabilidades. El mantenimiento es un proceso continuo que garantiza la satisfacción del usuario y la efectividad
+del sistema a largo plazo.
+9.- Documentación
+Se va realizando durante todas las fases del proyecto. Se trata de la etapa en la que se conciben y organizan los
+registros que describen cómo funciona el sistema, cómo fue desarrollado y cómo debe ser utilizado. Contempla
+manuales técnicos, guías de usuario, diagramas, o especificaciones que detallan la arquitectura, código, y
+procesos implementados durante el desarrollo.
+Esta etapa es esencial para facilitar el mantenimiento, la formación de usuarios y la continuidad del proyecto en el
+futuro. Una buena documentación asegura que tanto los desarrolladores como los usuarios puedan entender y
+trabajar con el software de manera eficiente, reduciendo el tiempo y esfuerzo necesarios para realizar cambios o
+solucionar problemas. De especial relevancia podrían ser los manuales:
+Manual de usuario
+Manual de administrador.
+Manual de instalación o despliegue.
